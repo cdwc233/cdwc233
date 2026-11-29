@@ -25,8 +25,4 @@ Here are some ideas to get you started:
     <br />🌱 If you want to know more about me, please visit my <a href="https://cdwc233.github.io/">blog</a>
     <br />
   </samp>
-
-| <a> <img align="center" src="https://github-readme-stats-pi-three-73.vercel.app/api?username=cdwc233&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="萌萌哒的油条's github stats" /> </a> | <a> <img align="center" src="https://github-readme-stats-pi-three-73.vercel.app/api/top-langs/?username=cdwc233&layout=compact&theme=buefy&hide_border=true" /> </a> | 
-| ------------- | ------------- |
-
 </p>
