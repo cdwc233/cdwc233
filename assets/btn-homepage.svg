@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="48" viewBox="0 0 256 48" fill="none">
+  <rect x="8.5" y="0.5" width="239" height="47" rx="9" fill="#11171d" stroke="#2d3843"/>
+  <rect x="18" y="45" width="220" height="2.5" rx="1.25" fill="#58a6ff"/>
+  <g transform="translate(76.5,14.0) scale(0.8333)" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></g>
+  <text x="106.5" y="28.7" font-family="'Cascadia Mono', Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#d2dbe2">HOMEPAGE</text>
+</svg>

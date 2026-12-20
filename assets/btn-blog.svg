@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="48" viewBox="0 0 256 48" fill="none">
+  <rect x="8.5" y="0.5" width="239" height="47" rx="9" fill="#11171d" stroke="#2d3843"/>
+  <rect x="18" y="45" width="220" height="2.5" rx="1.25" fill="#ffa657"/>
+  <g transform="translate(95.2,14.0) scale(0.8333)" stroke="#ffa657" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></g>
+  <text x="125.2" y="28.7" font-family="'Cascadia Mono', Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#d2dbe2">BLOG</text>
+</svg>
